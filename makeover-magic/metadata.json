@@ -1,0 +1,6 @@
+{
+  "name": "Makeover Magic",
+  "description": "A charming pastel beauty salon and makeup makeover mobile game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
